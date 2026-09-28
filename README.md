@@ -1,7 +1,6 @@
-# Hola, soy arsite
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B4L026BFFI)
+# Hola, soy Lott
 
-### Tecnólogo Creativo
+### Desarrollador Frontend
 
 Soy un apasionado de la tecnología, el desarrollo y la cultura Open Source. Me gusta construir herramientas, optimizar flujos de trabajo y explorar la intersección entre la tecnología y el arte. 
 
