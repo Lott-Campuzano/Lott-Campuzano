@@ -25,18 +25,24 @@
 <!-- studio:about -->
 ## About me
 
-- Computer Systems Engineer and Visual Communication Design student based in Mexico.
-- I design and build web products and creative tools, and I care about open source and the space where technology, design and sound meet.
-- I use AI-assisted development tools to move faster and focus on architecture, technical decisions and user experience.
+- **Design Engineer & Frontend Developer** from Mexico — Computer Systems Engineer who also studies Visual Communication Design, which means I argue about typography *and* write the RLS policies.
+- I build fast, opinionated web products, design systems, creative tools, and the occasional zero-dependency Rust CLI when `node_modules` gets out of hand.
+- Comfortable owning the full loop: visual architecture, accessible vanilla/React/Astro interfaces, Supabase/PostgreSQL backends, security gates, and shipping live.
+- I use AI-assisted workflows as leverage so I can spend more time on architecture, product taste, and craft that doesn't feel generic.
 
 <!-- studio:now -->
 ## Right now
 
-- 🧑‍💻 Junior Developer at Asflack, building Python and Anaconda course content
-- 🎨 Studying Visual Communication Design
-- 📻 Building [La Freqüencia](https://lafrequencia.vercel.app/), an independent online radio run with friends
-- 🛠️ Curating [FLMX](https://lott-campuzano.github.io/filmix/), an open archive of creative tools
-- 🌱 Learning React, Astro and Next.js
+- 🧑‍💻 **Junior Developer at Asflack** — designing interactive Python & Anaconda learning experiences (like [Anaconda Quest: Y2K](https://lott-campuzano.github.io/anaconda-quest-y2k/))
+- 🎨 **Visual Communication Design student** — turning design theory into real software
+- 📻 **Co-building [La Freqüencia](https://lafrequencia.vercel.app/)** — an independent online radio station run with friends
+- 🧩 **Maintaining open-source tools & communities:**
+  - **[Nostalgia UI](https://lott-campuzano.github.io/nostalgia-ui/)** — adaptive React + OKLCH design system so you can stop writing media queries at 2 am
+  - **[FLMX](https://lott-campuzano.github.io/filmix/)** — 1,000+ genuinely open-licensed creative & engineering resources with autonomous security-gated curation
+  - **[Mooral](https://lott-campuzano.github.io/mooral/)** & **[Hiperfoco](https://lott-campuzano.github.io/hiperfoco/)** — invite-only community art, design, and photography galleries powered by Supabase
+  - **[OC-1 Studio](https://lott-campuzano.github.io/oc1-studio/)** — Teenage Engineering-inspired terminal music studio with an Ableton Max for Live bridge
+  - **[Behemoth](https://lott-campuzano.github.io/behemoth/)** & **[Wrench](https://lott-campuzano.github.io/wrench/)** — zero-crate Rust QA/ISO auditor and cross-OS single-binary package manager
+  - **[weBasis](https://webasis.vercel.app)** · **[Mini-Cloud](https://lott-campuzano.github.io/mini-cloud/)** · **[Prometeo](https://prometeo-aid.vercel.app/)**
 
 <!-- studio:timeline -->
 ## Experience
@@ -46,7 +52,8 @@
 | Junior Developer | Asflack | 2026 to now |
 | Full Stack Developer | Tiendas Peón | 2025 to 2026 |
 | Professional Internship | Clínica Regional de Ixtapan de la Sal, ISSEMYM | 2025 to 2026 |
-| Social Service | Tecnológico de Estudios Suoeriores de Villa Guerrero | 2024 |
+| Social Service | Tecnológico de Estudios Superiores de Villa Guerrero | 2024 |
+
 
 <!-- studio:divider -->
 <picture>
