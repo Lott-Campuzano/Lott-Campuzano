@@ -39,8 +39,8 @@
 - 🧩 **Maintaining open-source tools & communities:**
   - **[Nostalgia UI](https://lott-campuzano.github.io/nostalgia-ui/)** — adaptive React + OKLCH design system so you can stop writing media queries at 2 am
   - **[FLMX](https://lott-campuzano.github.io/filmix/)** — 1,000+ genuinely open-licensed creative & engineering resources with autonomous security-gated curation
-  - **[Mooral](https://lott-campuzano.github.io/mooral/)** & **[Hiperfoco](https://lott-campuzano.github.io/hiperfoco/)** — invite-only community art, design, and photography galleries powered by Supabase
-  - **[OC-1 Studio](https://lott-campuzano.github.io/oc1-studio/)** — Teenage Engineering-inspired terminal music studio with an Ableton Max for Live bridge
+  - **[Mooral](https://galeria-campuzano.vercel.app/)** & **[Hiperfoco](https://openfoto.vercel.app/)** — invite-only community art, design, and photography galleries on Vercel + Supabase
+  - **[OC-1](https://lott-campuzano.github.io/oc1-studio/)** — Teenage Engineering-inspired terminal music studio with an Ableton Max for Live bridge
   - **[Behemoth](https://lott-campuzano.github.io/behemoth/)** & **[Wrench](https://lott-campuzano.github.io/wrench/)** — zero-crate Rust QA/ISO auditor and cross-OS single-binary package manager
   - **[weBasis](https://webasis.vercel.app)** · **[Mini-Cloud](https://lott-campuzano.github.io/mini-cloud/)** · **[Prometeo](https://prometeo-aid.vercel.app/)**
 
